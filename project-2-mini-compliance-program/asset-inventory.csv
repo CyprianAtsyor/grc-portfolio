@@ -1,0 +1,18 @@
+Asset ID,Asset,Type,Description,Owner,Classification,In scope
+A-01,Production AWS account,Cloud infrastructure,AWS (eu-central-1) hosting the platform,DevOps Lead,Confidential,Yes
+A-02,Customer database,Data and system,PostgreSQL database on Amazon RDS holding customer accounts and project data,CTO,Confidential,Yes
+A-03,Customer file storage,Data and system,S3 buckets holding files uploaded by customers,CTO,Confidential,Yes
+A-04,Source code repositories,Information,GitHub repositories for the platform and the infrastructure code,Head of Engineering,Confidential,Yes
+A-05,CI/CD pipeline,System,GitHub Actions workflows that build and deploy to production,Head of Engineering,Confidential,Yes
+A-06,Secrets and API keys,Information,Credentials stored in AWS Secrets Manager and CI secrets,DevOps Lead,Confidential,Yes
+A-07,Backups,Data,Database snapshots and versioned storage backups,DevOps Lead,Confidential,Yes
+A-08,Google Workspace,SaaS,"Email, calendar, documents and the identity provider for staff",Head of IT Operations,Internal,Yes
+A-09,Jira and Confluence,SaaS,"Tickets, specifications and internal documentation",Head of Engineering,Internal,Yes
+A-10,Slack,SaaS,Internal messaging,Head of IT Operations,Internal,Yes
+A-11,Customer support tool,SaaS,Helpdesk holding customer emails and tickets,Head of Customer Success,Confidential,Yes
+A-12,Billing platform,Third-party service,Payment processing; the company stores no card numbers,Finance Manager,Confidential,Yes (supplier controls only)
+A-13,HR and payroll platform,Third-party service,Employee records and payroll,HR Manager,Confidential,Yes (supplier controls only)
+A-14,Employee personal data,Information,"Contracts, payroll data and personal details of 35 staff",HR Manager,Confidential,Yes
+A-15,Customer personal data,Information,"Names, work email addresses and usage data of customers' end users",CEO,Confidential,Yes
+A-16,Company laptops,Hardware,35 laptops used by staff,Head of IT Operations,Internal,Yes
+A-17,Berlin coworking office,Facility,Shared office space run by a provider,Head of IT Operations,Not applicable,Partly (provider-managed)
